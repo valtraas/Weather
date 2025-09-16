@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Cuaca-Ku",
-    "slug": "Cuaca-Ku",
+    "slug": "cuacaku",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "0e05d872-abb6-4f25-903c-1344fe98c05e"
+      }
+    },
+    "owner": "neptsss"
   }
 }
